@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="76dp"
+    android:layout_height="76dp"
+    android:background="@drawable/marker_background">
+
+    <!-- 内层：60x60，透明圆角背景 → 生成圆角 Outline -->
+    <FrameLayout
+        android:id="@+id/inner_container"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center"
+        android:background="@drawable/marker_image_background"
+        android:clipToOutline="true">
+        <!-- android:clipToOutline="true"
+        ⚠️ 这个在 draw(canvas) 时无效-->
+
+        <ImageView
+            android:id="@+id/iv_marker_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/default_image"
+            android:contentDescription="@null" />
+
+    </FrameLayout>
+
+</FrameLayout>
+<!--
+当 clipToOutline="true" 时，View 的内容（包括背景、子视图、绘制内容等）
+会被裁剪（clipped）到其 Outline 所定义的区域之外，超出部分不可见。
+-->

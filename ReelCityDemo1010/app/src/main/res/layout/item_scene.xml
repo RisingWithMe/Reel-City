@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 单个地点的子项布局：对应 LocationViewHolder 中的所有控件 -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@drawable/card_border">
+
+
+    <ImageView
+        android:id="@+id/iv_scene"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/default_image"/> <!-- 占位图，后续用数据替换 -->
+
+    <!-- 右侧文本和评分区域 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+
+        <TextView
+            android:id="@+id/tv_scene_introduction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="XXX Happen"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"/>
+
+        <TextView
+            android:id="@+id/tv_scene_movie"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="xxx film"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"/>
+
+        <TextView
+            android:id="@+id/tv_scene_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="xxx location"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"/>
+
+
+    </LinearLayout>
+</LinearLayout>
